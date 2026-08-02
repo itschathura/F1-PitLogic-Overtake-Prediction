@@ -1,0 +1,28 @@
+{
+  "model_name": "XGBoost",
+  "features": [
+    "GapToCarAhead",
+    "SpeedDiffToAhead",
+    "TireAgeDiff",
+    "CompoundEncoded",
+    "CompoundAheadEncoded",
+    "TyreLife",
+    "DRS_Likely",
+    "Position",
+    "LapNumber",
+    "RaceProgress",
+    "LapsRemaining",
+    "TrackOvertakeRating",
+    "Sector1Delta",
+    "Sector2Delta",
+    "Sector3Delta",
+    "SpeedI1",
+    "SpeedI2",
+    "SpeedFL",
+    "SpeedST",
+    "IsEarlyRace",
+    "IsLateRace"
+  ],
+  "n_features": 21,
+  "needs_scaling": false
+}
